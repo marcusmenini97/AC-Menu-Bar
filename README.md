@@ -2,6 +2,11 @@
 
 App de barra de menus para macOS 26+ que controla o **ar-condicionado Elgin Wi-Fi**, com controles na **Central de Controle**.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/popover-dark.png">
+  <img src="docs/popover-light.png" width="340" alt="Popover do Casa: ar ligado no modo Frio a 23°, ventilação média">
+</picture>
+
 - **Ar**: liga e desliga, temperatura (arraste a barra ou use − e +), vento animado saindo do aparelho quando está ligado, modo, ventilação (arraste a barra) e extras (oscilar, sono, eco, display…). Aparência clara por padrão; dá para trocar em *Ajustes → Geral*.
 - **Central de Controle**: *Ar-condicionado* (liga/desliga mostrando a temperatura), *Ar +1°* e *Ar −1°*.
 - **Atalhos/Siri**: "Ligar o ar", "Desligar o ar" e "Ajustar o ar para X °C".
