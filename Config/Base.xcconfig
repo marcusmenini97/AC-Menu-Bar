@@ -1,0 +1,11 @@
+// Configuração de assinatura do Casa.
+// Para compilar com a sua conta Apple, copie Local.example.xcconfig para Local.xcconfig
+// (esse arquivo fica fora do git) e preencha o seu Team ID e prefixo de bundle.
+
+DEVELOPMENT_TEAM =
+CASA_BUNDLE_PREFIX = com.example
+
+#include? "Local.xcconfig"
+
+// App Group compartilhado entre o app e a extensão da Central de Controle.
+CASA_APP_GROUP = $(DEVELOPMENT_TEAM).$(CASA_BUNDLE_PREFIX).Casa

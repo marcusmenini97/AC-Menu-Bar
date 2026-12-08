@@ -1,0 +1,4 @@
+// Copie para Local.xcconfig e preencha com os seus dados.
+// O Team ID aparece em developer.apple.com/account → Membership details.
+DEVELOPMENT_TEAM = ABCDE12345
+CASA_BUNDLE_PREFIX = com.seunome

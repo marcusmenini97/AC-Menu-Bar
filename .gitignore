@@ -1,0 +1,13 @@
+build/
+CasaKit/.build/
+CasaKit/.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+devices.json
+tinytuya.json
+snapshot.json
+__pycache__/
+
+# Configuração local de assinatura (Team ID)
+Config/Local.xcconfig
